@@ -26,5 +26,5 @@ For the last two visualisations (Figures 1 and 2), I asked AI to create code for
 I used AI to understand what I had to change in the data (e.g., the date format) to make it suitable for the visualisations (timing, etc.).
 AI helped me change the code for the figures so that they could be uploaded correctly to GitHub (last class: 02.06.2026).
 
-# Note 
+## Note 
 This repository is public only for the purpose of my exam. Please do not copy, reuse or share its code or data.
